@@ -842,6 +842,132 @@
   background: rgba(54, 12, 24, 0.88);
 }
 
+/* ---------- Forest Theme Luxury Card Backgrounds ---------- */
+[data-theme='forest'] .bento-card--hero {
+  background-image:
+    linear-gradient(
+      115deg,
+      rgba(5, 19, 13, 0.72) 0%,
+      rgba(9, 28, 20, 0.46) 52%,
+      rgba(5, 19, 13, 0.62) 100%
+    ),
+    url('./assets/forest-hero-bg.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+[data-theme='forest'] .bento-card--hero:hover {
+  background-image:
+    linear-gradient(
+      115deg,
+      rgba(5, 19, 13, 0.62) 0%,
+      rgba(9, 28, 20, 0.36) 52%,
+      rgba(5, 19, 13, 0.5) 100%
+    ),
+    url('./assets/forest-hero-bg.jpg');
+}
+
+[data-theme='forest'] #docs.bento-card {
+  background-image:
+    linear-gradient(160deg, rgba(5, 20, 14, 0.7), rgba(9, 28, 20, 0.52)),
+    url('./assets/forest-docs-bg.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+[data-theme='forest'] #docs.bento-card:hover {
+  background-image:
+    linear-gradient(160deg, rgba(5, 20, 14, 0.58), rgba(9, 28, 20, 0.4)),
+    url('./assets/forest-docs-bg.jpg');
+}
+
+[data-theme='forest'] #social.bento-card {
+  background-image:
+    linear-gradient(160deg, rgba(5, 20, 14, 0.66), rgba(9, 28, 20, 0.48)),
+    url('./assets/forest-social-bg.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+[data-theme='forest'] #social.bento-card:hover {
+  background-image:
+    linear-gradient(160deg, rgba(5, 20, 14, 0.54), rgba(9, 28, 20, 0.36)),
+    url('./assets/forest-social-bg.jpg');
+}
+
+[data-theme='forest'] .gold-link {
+  background: rgba(6, 22, 16, 0.76);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+[data-theme='forest'] .gold-link:hover {
+  background: rgba(14, 42, 30, 0.88);
+}
+
+/* ---------- Ivory Theme Luxury Card Backgrounds ---------- */
+[data-theme='ivory'] .bento-card--hero {
+  background-image:
+    linear-gradient(
+      115deg,
+      rgba(255, 251, 242, 0.62) 0%,
+      rgba(255, 250, 238, 0.38) 52%,
+      rgba(255, 251, 242, 0.52) 100%
+    ),
+    url('./assets/ivory-hero-bg.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+[data-theme='ivory'] .bento-card--hero:hover {
+  background-image:
+    linear-gradient(
+      115deg,
+      rgba(255, 251, 242, 0.5) 0%,
+      rgba(255, 250, 238, 0.26) 52%,
+      rgba(255, 251, 242, 0.4) 100%
+    ),
+    url('./assets/ivory-hero-bg.jpg');
+}
+
+[data-theme='ivory'] #docs.bento-card {
+  background-image:
+    linear-gradient(160deg, rgba(255, 251, 242, 0.6), rgba(252, 246, 234, 0.44)),
+    url('./assets/ivory-docs-bg.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+[data-theme='ivory'] #docs.bento-card:hover {
+  background-image:
+    linear-gradient(160deg, rgba(255, 251, 242, 0.48), rgba(252, 246, 234, 0.32)),
+    url('./assets/ivory-docs-bg.jpg');
+}
+
+[data-theme='ivory'] #social.bento-card {
+  background-image:
+    linear-gradient(160deg, rgba(255, 251, 242, 0.58), rgba(252, 246, 234, 0.42)),
+    url('./assets/ivory-social-bg.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+[data-theme='ivory'] #social.bento-card:hover {
+  background-image:
+    linear-gradient(160deg, rgba(255, 251, 242, 0.44), rgba(252, 246, 234, 0.3)),
+    url('./assets/ivory-social-bg.jpg');
+}
+
+[data-theme='ivory'] .gold-link {
+  background: rgba(255, 252, 244, 0.82);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+[data-theme='ivory'] .gold-link:hover {
+  background: rgba(255, 247, 228, 0.94);
+}
+
 .card-spotlight {
   position: absolute;
   inset: 0;
